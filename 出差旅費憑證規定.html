@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>交通 / 出差旅費</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", sans-serif;
+    background: #80b7c4;
+    color: #1a1a18;
+    padding: 2rem 1rem;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .section-title {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color: #1a1a18;
+  }
+  .card {
+    background: #ffffff;
+    border: 0.5px solid rgba(0,0,0,0.12);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+  }
+  .card-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: #5f5e5a;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .item {
+    display: flex;
+    gap: 8px;
+    padding: 4px 0;
+    color: #1a1a18;
+  }
+  .item-label {
+    color: #888780;
+    font-size: 13px;
+    min-width: 28px;
+    flex-shrink: 0;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 4px;
+  }
+  .badge-dom { background: #eaf3de; color: #3b6d11; }
+  .badge-int { background: #faeeda; color: #854f0b; }
+  .tag-all {
+    font-size: 11px;
+    font-weight: 500;
+    color: #854f0b;
+    background: #faeeda;
+    border-radius: 6px;
+    padding: 1px 7px;
+    display: inline-block;
+  }
+  .divider {
+    border: none;
+    border-top: 0.5px solid rgba(0,0,0,0.1);
+    margin: 0.75rem 0;
+  }
+  .sub-section { margin-bottom: 0.75rem; }
+  .sub-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #5f5e5a;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .note {
+    font-size: 14px;
+    color: #5f5e5a;
+    line-height: 1.6;
+  }
+  strong { font-weight: 500; color: #1a1a18; }
+
+  @media print {
+    body { background: #fff; padding: 1rem; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <p class="section-title">North —— 交通 / 出差旅費</p>
+
+  <div class="card">
+    <div class="card-title">返回後必辦</div>
+    <div class="item">填寫出差報告，並檢附出差照片及相關憑證。</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">機票 <span class="tag-all">a、b、c 三者皆須取得</span></div>
+    <div class="item"><span class="item-label">a.</span><span>電子機票（行程航班資訊）</span></div>
+    <div class="item"><span class="item-label">b.</span><span>購買證明（航空公司購買證明 或 平台／旅社之代收轉付單據）</span></div>
+    <div class="item"><span class="item-label">c.</span><span>登機證（機票存根或電子登機證）；遺失時，需取具航空公司所開立之旅客搭乘證明文件</span></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">車資</div>
+    <div class="sub-section">
+      <div class="sub-title"><span class="badge badge-dom">國內</span>收集以下任一搭乘憑證</div>
+      <div class="item"><span class="item-label">(1)</span><span>高鐵票根 或 APP 乘車購票證明（可輸入統編）</span></div>
+      <div class="item"><span class="item-label">(2)</span><span>火車票根 或 APP 乘車購票證明</span></div>
+      <div class="item"><span class="item-label">(3)</span><span>捷運搭乘證明</span></div>
+      <div class="item"><span class="item-label">(4)</span><span>計程車收據</span></div>
+      <div class="item"><span class="item-label">(5)</span><span>Uber 搭乘證明</span></div>
+    </div>
+    <hr class="divider">
+    <div class="sub-section">
+      <div class="sub-title"><span class="badge badge-int">國外</span>收集以下任一憑證</div>
+      <div class="note">交通工具之搭乘憑證、票根、搭乘證明等，或租賃公司開立之車輛出租憑證，或租車之加油收據。</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">住宿 <span class="tag-all">a、b、c 三者皆須取得</span></div>
+    <div class="item"><span class="item-label">a.</span><span>平台或官網訂房資訊</span></div>
+    <div class="item"><span class="item-label">b.</span><span>旅店發票收據 或 平台代收轉付單據</span></div>
+    <div class="item"><span class="item-label">c.</span><span>旅館開立的入住憑證（退房時主動向櫃台索取飯店開立的住宿事實證明）</span></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">其他費用</div>
+    <div class="note">因出差所需所辦理之<strong>簽證費、護照辦理費、證件照費用</strong>等，檢附相關憑證報核。</div>
+    <hr class="divider">
+    <div class="sub-section">
+      <div class="sub-title"><span class="badge badge-int">美簽</span>核准後請款</div>
+    <div class="item"><span class="item-label">a.</span><span>刷卡紀錄之截圖（含手續費）</span></div>
+    <div class="item"><span class="item-label">b.</span><span>Payment Acceptance - Receipt（要印出來帶去面試的那張）</span></div>
+    <div class="item"><span class="item-label">c.</span><span>個人的護照影本</span></div>
+      <div class="note">
+    </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
